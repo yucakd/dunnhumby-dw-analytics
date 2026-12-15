@@ -2,8 +2,7 @@
 
 SQL exploratory analysis and a 5-page Power BI dashboard on the Dunnhumby *The Complete Journey* star schema: sales trends, household segments, product performance and coupon campaign effectiveness.
 
-The analysis runs on top of the star schema built in the companion repository, [dunnhumby-data-warehouse](https://github.com/yucakd/dunnhumby-data-warehouse) (SQL Server, Bronze → Silver → Gold). The exploratory part follows the structure of the Data With Baraa SQL data analytics series (database, dimensions, date and measures exploration, magnitude and ranking analysis), extended with time, performance, segmentation and campaign analysis.
-
+The analysis runs on top of the star schema built in the companion repository, dunnhumby-data-warehouse (SQL Server, Bronze → Silver → Gold). The project covers database exploration, dimension and date analysis, key measures, magnitude and ranking analysis, time trends, performance evaluation, customer segmentation and campaign analysis.
 ---
 
 ## The Data
