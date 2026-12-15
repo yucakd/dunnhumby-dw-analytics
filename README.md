@@ -44,7 +44,26 @@ Scripts 12 and 13 create the `report_households` and `report_products` views tha
 
 ## Dashboard
 
-A 5-page Power BI report on the `DunnhumbyAnalytics` database (Import mode).
+A 5-page Power BI report on the `DunnhumbyAnalytics` database.
+
+
+
+
+### 01 - Overview
+![Overview](dashboard/01-Overview.png)
+
+### 02 - Household Analysis
+![Household](dashboard/02-Household.png)
+
+### 03 - Product Analysis
+![Products](dashboard/03-Products.png)
+
+### 04 - Time Trend
+![Time Trend](dashboard/04-Time_Trend.png)
+
+### 05 - Campaign Analysis
+![Campaigns](dashboard/05-Campaigns.png)
+
 
 | Page | Focus | Main visuals |
 |---|---|---|
