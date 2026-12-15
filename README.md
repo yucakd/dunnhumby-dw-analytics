@@ -114,3 +114,10 @@ Requirements: SQL Server, SQL Server Management Studio and Power BI Desktop.
 ## Tech Stack
 
 SQL Server · T-SQL · Power BI (DAX)
+
+
+---
+
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/do%C4%9Fukan-yucak-618313434/)
