@@ -53,7 +53,7 @@ A 5-page Power BI report on the `DunnhumbyAnalytics` database.
 ![Overview](dashboard/01-Overview.png)
 
 ### 02 - Household Analysis
-![Household](dashboard/02-Household.png)
+![Households](dashboard/02-Households.png)
 
 ### 03 - Product Analysis
 ![Products](dashboard/03-Products.png)
