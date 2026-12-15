@@ -2,9 +2,7 @@
 
 SQL exploratory analysis and a 5-page Power BI dashboard on the Dunnhumby *The Complete Journey* star schema: sales trends, household segments, product performance and coupon campaign effectiveness.
 
-The analysis runs on top of the star schema built in the companion repository, dunnhumby-data-warehouse (SQL Server, Bronze → Silver → Gold). The project covers database exploration, dimension and date analysis, key measures, magnitude and ranking analysis, time trends, performance evaluation, customer segmentation and campaign analysis.
----
-
+The analysis runs on top of the star schema built in the companion repository, [dunnhumby-data-warehouse](https://github.com/yucakd/dunnhumby-data-warehouse) (SQL Server, Bronze → Silver → Gold). The project covers database exploration, dimension and date analysis, key measures, magnitude and ranking analysis, time trends, performance evaluation, customer segmentation and campaign analysis.
 ## The Data
 
 Two years of shopping history from **2,500 households** of a retailer: 2.6 million receipt lines, 92,353 products, and the direct-marketing campaigns and coupons the households received. See the warehouse repository for the full source description and the data model.
